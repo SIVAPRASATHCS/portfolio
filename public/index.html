@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sivaprasath M - Cybersecurity Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0a192f;
+            background-image: url('https://images.unsplash.com/photo-1510915228340-29c85a43dcfe?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1770&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: #d1d5db;
+        }
+
+        .glass-effect {
+            background: linear-gradient(135deg, rgba(10, 25, 47, 0.85), rgba(10, 25, 47, 0.75));
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .skill-card, .project-card, .experience-item {
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+        }
+
+        .skill-card:hover, .project-card:hover, .experience-item:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 25px -5px rgba(59, 130, 246, 0.2), 0 10px 10px -5px rgba(59, 130, 246, 0.1);
+        }
+
+        /* For Scroll Animations */
+        .animate-on-scroll {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+
+        .animate-on-scroll.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Typing cursor effect */
+        .typing-cursor {
+            border-right: .15em solid #3b82f6;
+            animation: blink-caret .75s step-end infinite;
+        }
+
+        /* Active Nav Link */
+        .active-nav {
+            color: #60a5fa; /* A lighter blue */
+            font-weight: 600;
+        }
+
+        /* Experience Timeline Animation */
+        .timeline-line {
+            transform: scaleY(0);
+            transform-origin: top;
+            transition: transform 0.8s ease-in-out;
+        }
+
+        .is-visible .timeline-line {
+            transform: scaleY(1);
+        }
+
+        /* Back to top button */
+        #to-top-btn {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #3b82f6;
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            font-size: 24px;
+            cursor: pointer;
+            display: none;
+            opacity: 0;
+            transition: opacity 0.3s, transform 0.3s;
+            z-index: 1000;
+        }
+
+        #to-top-btn:hover {
+            background-color: #2563eb;
+            transform: scale(1.1);
+        }
+
+        #to-top-btn.show {
+            display: block;
+            opacity: 1;
+        }
+
+        @keyframes blink-caret {
+            from, to { border-color: transparent }
+            50% { border-color: #3b82f6; }
+        }
+    </style>
+</head>
+
+<body class="antialiased">
+    <!-- ...existing code... -->
+</body>
+</html>
